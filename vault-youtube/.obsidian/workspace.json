@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "home.md",
+                "file": "canal-yhanntech.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "home"
+              "title": "canal-yhanntech"
             }
           }
         ]
@@ -94,7 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "home.md",
+                "file": "canal-yhanntech.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Links inversos para home"
+              "title": "Links inversos para canal-yhanntech"
             }
           },
           {
@@ -113,12 +113,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "home.md",
+                "file": "canal-yhanntech.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Links de saída para home"
+              "title": "Links de saída para canal-yhanntech"
             }
           },
           {
@@ -156,13 +156,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "home.md",
+                "file": "canal-yhanntech.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Sumário de home"
+              "title": "Sumário de canal-yhanntech"
             }
           }
         ]
@@ -185,8 +185,11 @@
   },
   "active": "c59bd65da6db123d",
   "lastOpenFiles": [
-    "Inbox/_sobre-esta-pasta.md",
+    "Pesquisa/pesquisa-santroller.md",
+    "Projetos/guitar-hero-ressurreicao.md",
+    "canal-yhanntech.md",
     "home.md",
+    "Inbox/_sobre-esta-pasta.md",
     "Templates/template-roteiro.md",
     "CLAUDE.md",
     "Templates/template-referencia.md",
@@ -195,9 +198,6 @@
     "Templates/template-nota-diaria.md",
     "Roteiros/roteiro-ep1-guitar-hero.md",
     "Referencias/referencia-manojobs.md",
-    "Referencias/referencia-gabriel-de-pinho.md",
-    "Projetos/guitar-hero-ressurreicao.md",
-    "Pesquisa/pesquisa-santroller.md",
-    "canal-yhanntech.md"
+    "Referencias/referencia-gabriel-de-pinho.md"
   ]
 }
